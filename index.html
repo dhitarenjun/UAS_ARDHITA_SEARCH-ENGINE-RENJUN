@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RenjunSearch - Mesin Pencari Informasi Renjun NCT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🦊 Renjun<span>Search</span></h1>
+            <p>Information Retrieval System berbasis TF-IDF & Cosine Similarity</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Bagian Statistik Indeks -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <h3 id="total-docs">0</h3>
+                <p>Total Dokumen</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="total-categories">0</h3>
+                <p>Kategori Berita</p>
+            </div>
+        </section>
+
+        <!-- Kotak Pencarian -->
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Masukkan kata kunci pencarian (misal: vokal, konser, fashion)...">
+                <button id="search-btn">Cari Berita</button>
+            </div>
+        </section>
+
+        <!-- Filter Kategori -->
+        <section class="filter-section">
+            <span class="filter-label">Filter Kategori:</span>
+            <div id="category-tags" class="category-tags">
+                <button class="tag active" data-category="all">Semua</button>
+                <!-- Kategori lain akan diisi otomatis lewat JavaScript -->
+            </div>
+        </section>
+
+        <!-- Hasil Pencarian -->
+        <section class="results-section">
+            <div class="results-header">
+                <h2 id="results-count">Silakan masukkan kata kunci untuk memulai pencarian.</h2>
+            </div>
+            <div id="results-container" class="results-container">
+                <!-- Hasil pencarian akan muncul di sini -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RenjunSearch | Tugas Akhir Information Retrieval | Informatika UNUGHA Cilacap</p>
+    </footer>
+
+    <!-- Hubungkan berkas JavaScript -->
+    <script src="dataset.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
